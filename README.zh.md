@@ -1,6 +1,6 @@
 # dsh-wsl-open
 
-> **DSH 0.3.0-rc.2：** 已适配 DeepSeek Harness `0.3.0-rc.2`（`engines.dsh: ^0.3.0-rc.2`）。
+> **DSH 0.3.0-rc.4：** 已适配 DeepSeek Harness `0.3.0-rc.4`（`engines.dsh: ^0.3.0-rc.4`）。
 > **套件安装：** 见 [dsh-wsl-kit](https://github.com/173787247/dsh-wsl-kit)。推荐 `KIT_SET=daily` | `llm` | `github` | `full`。故障树：[TROUBLESHOOTING.zh.md](https://github.com/173787247/dsh-wsl-kit/blob/master/docs/TROUBLESHOOTING.zh.md)。
 
 
@@ -28,8 +28,8 @@ flowchart LR
 | 项 | 值 |
 |----|----|
 | **插件** | `dsh-wsl-open` **0.2.0** |
-| **最低 dsh** | ≥ **0.3.0-rc.2**（Windows 中继 `:3081` 一次性 `?token=`） |
-| **最新验证** | 以 [dsh-wsl-kit 兼容性](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) 为准（当前 **`0.3.0-rc.2`**）— 套件唯一真源 |
+| **最低 dsh** | ≥ **0.3.0-rc.4**（Windows 中继 `:3081` 一次性 `?token=`） |
+| **最新验证** | 以 [dsh-wsl-kit 兼容性](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) 为准（当前 **`0.3.0-rc.4`**）— 套件唯一真源 |
 | **套件档位** | `daily`（亦含于 `github` / `full`；fetch+net 亦在 `llm`） |
 | **云端 Flash** | settings / `llm-deepseek` 使用 **`deepseek-flash`**（V4.1 Flash）；本插件不配置模型 id |
 | **Agent Teams** | dsh rc.2 由核心支持（具名子代理 + 共享任务板）；旧实验 profile 已退役。本插件不依赖 |
